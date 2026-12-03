@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Credentials — NEVER commit these
+*.json
+!**/package.json
+.env
+
+# Large data exports
+*.csv
+!dashboard/data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
