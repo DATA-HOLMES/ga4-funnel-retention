@@ -1,0 +1,3 @@
+view_item_list = 71, while select_item = 31,007 You select an item from a list, so list views should far outnumber selections. This event is almost certainly broken or missing in the export. **Decision** : keep view_item_list out of the funnel, and say why in the Limitations section. This is the first concrete example of Google's "limited internal consistency" warning.
+No view_cart or remove_from_cart events. The funnel can't include a cart-review step, so add_to_cart → begin_checkout is the closest we get.
+first_visit ÷ session_start ≈ 0.73. first_visit fires roughly once per new user, and session_start fires once per session. So there are about 1.38 sessions per new user in this window.
