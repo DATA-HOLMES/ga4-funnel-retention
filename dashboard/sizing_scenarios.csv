@@ -1,0 +1,4 @@
+scenario,recovery_pct,uplift_pts,new_rate_pct,extra_buyers_low,extra_buyers_point,extra_buyers_high,pct_more_buyers
+conservative,2.5,1.36,46.85,130,132,135,3.0
+middle,5.0,2.73,48.21,260,265,270,6.0
+optimistic,10.0,5.45,50.94,520,530,539,12.0

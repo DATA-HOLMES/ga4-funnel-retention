@@ -1,0 +1,15 @@
+metric,dimension,group,k,n,rate_pct,ci_low_pct,ci_high_pct,ci_width_pts
+checkout_to_purchase,device_category,desktop,2517,5599,44.95,43.66,46.26,2.6
+checkout_to_purchase,device_category,mobile,1802,3898,46.23,44.67,47.8,3.13
+checkout_to_purchase,device_category,tablet,100,218,45.87,39.39,52.5,13.11
+checkout_to_purchase,device_category,ALL,4419,9715,45.49,44.5,46.48,1.98
+checkout_to_purchase,channel,direct,1012,2297,44.06,42.04,46.1,4.06
+checkout_to_purchase,channel,organic,1559,3492,44.64,43.0,46.3,3.3
+checkout_to_purchase,channel,paid_search,217,461,47.07,42.56,51.63,9.07
+checkout_to_purchase,channel,referral,741,1575,47.05,44.59,49.52,4.93
+checkout_to_purchase,channel,unknown,890,1890,47.09,44.85,49.34,4.49
+checkout_to_purchase,channel,ALL,4419,9715,45.49,44.5,46.48,1.98
+repeat_purchase,device_category,desktop,255,2115,12.06,10.74,13.51,2.77
+repeat_purchase,device_category,mobile,180,1516,11.87,10.34,13.6,3.26
+repeat_purchase,device_category,tablet,5,82,6.1,2.63,13.49,10.86
+repeat_purchase,device_category,ALL,440,3713,11.85,10.85,12.93,2.08

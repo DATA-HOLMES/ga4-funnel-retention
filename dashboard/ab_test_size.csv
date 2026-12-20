@@ -1,0 +1,4 @@
+scenario,uplift_pts,starters_per_arm,total_starters,days_at_holiday_volume
+conservative,1.36,21004,42008,398
+middle,2.73,5261,10522,100
+optimistic,5.45,1318,2636,25

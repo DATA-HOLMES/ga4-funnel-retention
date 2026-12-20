@@ -10,7 +10,7 @@ __pycache__/
 
 # Large data exports
 *.csv
-!dashboard/data/*.csv
+!dashboard/*.csv
 
 # OS
 .DS_Store
