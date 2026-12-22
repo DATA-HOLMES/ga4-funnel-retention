@@ -1,7 +1,7 @@
 # Problem Statement
 
 ## 1. Business question
-The scope of the project is to identify where the biggest drop-off in Google's merchandise store purchase and funnel ,does it differ by device and traffic channel and which customers come back to buy again?
+Where is the biggest drop-off in the Google Merchandise Store purchase funnel, does it differ by device and traffic channel, and which customers come back to buy again?
 
 ## 2. Data
 - **Source:** Obfuscated sample of the Google Merchandise Store's GA4 export,
@@ -53,7 +53,7 @@ purchase rate than users who don't.
 | Hypothesis | Outcome |
 |---|---|
 | H1 | Rejected. Mobile is not lower: desktop − mobile = −1.27 pts [95% CI −3.31, +0.76]; χ²(2) = 1.52, p = 0.468, V = 0.013 |
-| H2 | Not supported: χ²(3) = 4.44, p = 0.218, V = 0.024 (4 known channels). **Deviation:** tested at begin_checkout → purchase, not overall conversion, to match H1 and the actionable step |
+| H2 | Rejected by the pre-set rule (V < 0.1), but a small difference exists. Overall (view_item → purchase, 4 known channels): χ²(3) = 9.98, p = 0.019, V = 0.014. Only referral vs organic holds after Holm correction: 7.79% vs 6.81%, +0.97 pts [95% CI 0.35, 1.62], p = 0.012. **Added test:** at begin_checkout → purchase, no detectable difference: χ²(3) = 4.44, p = 0.218, V = 0.024 |
 | H3 | Not testable as written: 1,478 of 4,419 purchasers have no add_to_cart event, so the view → cart drop is inflated by tracking gaps |
 | H4 | Not supported: 12.06% vs 11.87%, χ²(1) = 0.03, p = 0.867, V = 0.003 |
 | H5, H6 | Not pursued in this version |
